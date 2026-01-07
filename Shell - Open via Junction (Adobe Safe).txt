@@ -1,0 +1,2 @@
+reg add "HKCR\SystemFileAssociations\.pdf\shell\OpenWithJunction" /ve /t REG_SZ /d "Open via Junction (Adobe Safe)" /f
+reg add "HKCR\SystemFileAssociations\.pdf\shell\OpenWithJunction\command" /ve /t REG_SZ /d "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\Scripts\Open-PdfViaJunction.ps1\" \"%1\"" /f
