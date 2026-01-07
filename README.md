@@ -9,3 +9,5 @@ Workaround to Adobe Reader not opening pdf files in long paths.
 6. Right click on a pdf file and the option 'Open via Junction (Adobe Safe)' should appear.
 7. Browse to a long path where there is a pdf file that won't open using normal method.
 8. Try right click and 'Open via Junction (Adobe Safe)' instead it should now open successfully.
+
+![Screenshot](https://github.com/CarlGreenApps/Open-PdfViaJunction/blob/main/Shell%20-%20Open%20via%20Junction%20(Adobe%20Safe).png)
